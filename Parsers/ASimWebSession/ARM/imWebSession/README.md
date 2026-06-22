@@ -1,6 +1,6 @@
 # Source agnostic ASIM WebSession Normalization Parser
 
-This template deploys the ASIM WebSession schema parser for Source agnostic.
+ARM template for ASIM WebSession schema parser for Source agnostic.
 
 This ASIM parser supports filtering and normalizing Web Session logs from all supported sources to the ASIM Web Session normalized schema.
 
@@ -12,6 +12,9 @@ For more information, see:
 - [Normalization and the Advanced Security Information Model (ASIM)](https://aka.ms/AboutASIM)
 - [Deploy all of ASIM](https://aka.ms/DeployASIM)
 - [ASIM WebSession normalization schema reference](https://aka.ms/ASimWebSessionDoc)
+
+For the changelog, see:
+- [CHANGELOG](https://github.com/Azure/Azure-Sentinel/blob/master/Parsers/ASimWebSession/CHANGELOG/imWebSession.md)
 
 <br>
 

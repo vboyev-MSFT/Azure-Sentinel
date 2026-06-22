@@ -2,11 +2,14 @@
   "Name": "AbnormalSecurity",
   "Author": "AbnormalSecurity - support@abnormalsecurity.com",
   "Logo": "<img src=\"https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Solutions/AbnormalSecurity/Data%20Connectors/Logo/abnormalsecurity.svg\" width=\"60px\" height=\"60px\">",
-  "Description": "The Abnormal Security data connector provides the capability to ingest threat and case logs into Azure Sentinel using the [Abnormal Security Rest API.](https://app.swaggerhub.com/apis/abnormal-security/abx/)",
+  "Description": "The Abnormal Security solution provides real-time security event ingestion from Abnormal's cloud email security platform into Microsoft Sentinel. Supports both push-based (CCF Push) and pull-based (Azure Functions) connectors. The push connector routes events to per-event-type tables (threats, cases, audit logs, abuse mailbox, posture changes, ATO cases, remediations, vendor cases) using the Codeless Connector Framework.",
   "Data Connectors": [
+    "Data Connectors/AbnormalSecurity_CCF/AbnormalSecurity_connectorDefinition.json",
     "Data Connectors/AbnormalSecurity_API_FunctionApp.json"
   ],
-  "BasePath": "C:/GitHub/Azure-Sentinel/Solutions/AbnormalSecurity",
-  "Version": "1.0.0",
-  "Metadata": "SolutionMetadata.json"
+  "BasePath": "C:\\GitHub\\Azure-Sentinel\\Solutions\\AbnormalSecurity",
+  "Version": "3.0.0",
+  "Metadata": "SolutionMetadata.json",
+  "TemplateSpec": true,
+  "Is1PConnector": false
 }

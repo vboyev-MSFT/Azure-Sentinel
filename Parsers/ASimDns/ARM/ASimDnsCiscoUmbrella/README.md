@@ -1,6 +1,6 @@
 # Cisco Umbrella ASIM Dns Normalization Parser
 
-This template deploys the ASIM Dns schema parser for Cisco Umbrella.
+ARM template for ASIM Dns schema parser for Cisco Umbrella.
 
 This ASIM parser supports normalizing Cisco Umbrella DNS logs to the ASIM Dns normalized schema.
 
@@ -12,6 +12,9 @@ For more information, see:
 - [Normalization and the Advanced Security Information Model (ASIM)](https://aka.ms/AboutASIM)
 - [Deploy all of ASIM](https://aka.ms/DeployASIM)
 - [ASIM Dns normalization schema reference](https://aka.ms/ASimDnsDoc)
+
+For the changelog, see:
+- [CHANGELOG](https://github.com/Azure/Azure-Sentinel/blob/master/Parsers/ASimDns/CHANGELOG/ASimDnsCiscoUmbrella.md)
 
 <br>
 

@@ -3,6 +3,7 @@ name: SlackAudit - Empty User Agent
 description: |
   'This query shows connections to the Slack Workspace with empty User Agent.'
 severity: Low
+status: Available
 requiredDataConnectors:
   - connectorId: SlackAuditAPI
     dataTypes:
@@ -19,10 +20,17 @@ query: |
   SlackAudit
   | where isempty(UserAgentOriginal)
   | extend AccountCustomEntity = SrcUserName
+  | project TimeGenerated, AccountCustomEntity, SrcUserName, UserAgentOriginal
 entityMappings:
-  - entityType: Account
-    fieldMappings:
-      - identifier: FullName
-        columnName: AccountCustomEntity
-version: 1.0.0
+- entityType: Account
+  fieldMappings:
+  - identifier: FullName
+    columnName: AccountCustomEntity
+alertDetailsOverride:
+  alertDisplayNameFormat: Slack audit empty user agent for {{SrcUserName}}
+  alertDescriptionFormat: Slack activity from {{SrcUserName}} at {{TimeGenerated}}.
+customDetails:
+  SlackUser: SrcUserName
+  UserAgent: UserAgentOriginal
+version: 1.0.1
 kind: Scheduled

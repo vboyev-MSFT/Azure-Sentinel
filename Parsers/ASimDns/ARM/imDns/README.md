@@ -1,6 +1,6 @@
 # Source agnostic ASIM Dns Normalization Parser
 
-This template deploys the ASIM Dns schema parser for Source agnostic.
+ARM template for ASIM Dns schema parser for Source agnostic.
 
 This ASIM parser supports filtering and normalizing DNS activity logs from all supported sources to the ASIM DNS activity normalized schema.
 
@@ -12,6 +12,9 @@ For more information, see:
 - [Normalization and the Advanced Security Information Model (ASIM)](https://aka.ms/AboutASIM)
 - [Deploy all of ASIM](https://aka.ms/DeployASIM)
 - [ASIM Dns normalization schema reference](https://aka.ms/ASimDnsDoc)
+
+For the changelog, see:
+- [CHANGELOG](https://github.com/Azure/Azure-Sentinel/blob/master/Parsers/ASimDns/CHANGELOG/imDns.md)
 
 <br>
 

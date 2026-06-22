@@ -1,6 +1,6 @@
 # Squid Proxy ASIM WebSession Normalization Parser
 
-This template deploys the ASIM WebSession schema parser for Squid Proxy.
+ARM template for ASIM WebSession schema parser for Squid Proxy.
 
 This ASIM parser supports filtering and normalizing Squid Proxy logs produced by the Microsoft Sentinel Squid Connector to the ASIM Web Session normalized schema. The parser supports squid native log format.
 
@@ -12,6 +12,9 @@ For more information, see:
 - [Normalization and the Advanced Security Information Model (ASIM)](https://aka.ms/AboutASIM)
 - [Deploy all of ASIM](https://aka.ms/DeployASIM)
 - [ASIM WebSession normalization schema reference](https://aka.ms/ASimWebSessionDoc)
+
+For the changelog, see:
+- [CHANGELOG](https://github.com/Azure/Azure-Sentinel/blob/master/Parsers/ASimWebSession/CHANGELOG/vimWebSessionSquidProxy.md)
 
 <br>
 
